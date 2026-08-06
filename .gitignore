@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.xlsx
+.streamlit/
+REBUILD_PLAN.md

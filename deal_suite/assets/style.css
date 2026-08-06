@@ -1,0 +1,135 @@
+/* Deal Analysis Suite — dark financial terminal theme */
+
+:root {
+    --bg-primary: #0f1117;
+    --bg-card: #1c1f26;
+    --accent-teal: #00d4aa;
+    --accent-red: #ff4d4d;
+    --accent-yellow: #f5a623;
+    --text-primary: #e8eaed;
+    --text-muted: #9aa0a6;
+    --border-color: #2d3139;
+}
+
+.stApp {
+    background-color: var(--bg-primary);
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+[data-testid="stSidebar"] {
+    background-color: #14161c;
+    border-right: 1px solid var(--border-color);
+}
+
+h1, h2, h3, h4, h5, h6, p, label, span {
+    color: var(--text-primary);
+}
+
+.deal-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 16px;
+}
+
+.deal-card h3 {
+    margin-top: 0;
+    color: var(--accent-teal);
+    font-size: 1.1rem;
+}
+
+.positive-value {
+    color: var(--accent-teal);
+    font-weight: 600;
+}
+
+.negative-value {
+    color: var(--accent-red);
+    font-weight: 600;
+}
+
+.warning-value {
+    color: var(--accent-yellow);
+    font-weight: 600;
+}
+
+.linked-badge {
+    display: inline-block;
+    background-color: rgba(0, 212, 170, 0.15);
+    color: var(--accent-teal);
+    font-size: 0.72rem;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 999px;
+    margin-left: 8px;
+    vertical-align: middle;
+    border: 1px solid rgba(0, 212, 170, 0.35);
+}
+
+.headline-banner {
+    padding: 24px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.headline-banner h1 {
+    color: white;
+    margin: 0;
+    font-size: 2.2rem;
+}
+
+.headline-accretive {
+    background-color: #0d5c47;
+    border: 1px solid var(--accent-teal);
+}
+
+.headline-dilutive {
+    background-color: #5c1a1a;
+    border: 1px solid var(--accent-red);
+}
+
+.headline-breakeven {
+    background-color: #3d3d3d;
+    border: 1px solid var(--text-muted);
+}
+
+.home-hero {
+    background: linear-gradient(135deg, #1c1f26 0%, #0f1117 100%);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 48px 40px;
+    margin-bottom: 32px;
+}
+
+.home-hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 8px;
+}
+
+.home-hero p {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+}
+
+.workflow-step {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin-bottom: 12px;
+}
+
+.workflow-step strong {
+    color: var(--accent-teal);
+}
+
+.scorecard-table td:last-child {
+    text-align: center;
+    font-size: 1.2rem;
+}
+
+[data-testid="stDataFrame"] td {
+    font-variant-numeric: tabular-nums;
+}
